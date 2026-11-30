@@ -5,9 +5,9 @@
 
 <br><br>
 
-[![1002190452-removebg-preview.png](https://i.postimg.cc/Vv0MbSXW/1002190452-removebg-preview.png)](https://postimg.cc/MfxXCpPn)
+[![1002187853-removebg-preview.png](https://i.postimg.cc/nz0gp13G/1002187853-removebg-preview.png)](https://postimg.cc/Kk3J5tS1)
 
-<br>"𝒊𝒇 𝑰 𝒍𝒐𝒔𝒕 𝒊𝒕, 𝒔𝒐𝒎𝒆𝒃𝒐𝒅𝒚 𝒆𝒍𝒔𝒆 𝒘𝒊𝒍𝒍 𝒄𝒉𝒆𝒆𝒓 𝒚𝒐𝒖 𝒃𝒖𝒕 𝒘𝒉𝒐 𝒆𝒍𝒔𝒆 𝒄𝒐𝒖𝒍𝒅 𝒍𝒐𝒗𝒆 𝒎𝒆 𝒒𝒖𝒊𝒕𝒆 𝒂𝒔 𝒌𝒊𝒏𝒅𝒍𝒚 𝒂𝒔 𝒚𝒐𝒖?"<br>
+ [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=11&pause=1000&color=362E37&center=true&vCenter=true&width=450&lines=Oh%2C+I+got%2C+I+got%2C+I+gotta+find+a+way+to+let+go+;Oh%2C+God%2C+I+gotta+get+out+of+the+echo;You're+stuck+on+my+tongue+like+cinnamon.)](https://git.io/typing-svg)
 
 <a href=https://ecrin.straw.page/>straw page</a>
 &nbsp;
