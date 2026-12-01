@@ -11,7 +11,6 @@
 
 <a href=https://ecrin.straw.page/>straw page</a>
 &nbsp;
-<a href=https://guns.lol/ecryn>guns</a>
 <a href=https://reirei.atabook.org>ata</a>
 <br>  <br>
 
