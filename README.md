@@ -5,7 +5,7 @@
 
 <br><br>
 
-[![04608efd-34c8-4400-9fb6-bf994d4beb27-removalai-preview.png](https://i.postimg.cc/436ZXXC5/04608efd-34c8-4400-9fb6-bf994d4beb27-removalai-preview.png)](https://postimg.cc/t1485Q4Z)
+[![0942c0425aaf1174ab10ad58d10e8b0a.gif](https://i.postimg.cc/q7qsc6nL/0942c0425aaf1174ab10ad58d10e8b0a.gif)](https://postimg.cc/f34SDL8t)
 
  [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=11&pause=1000&color=362E37&center=true&vCenter=true&width=450&lines=Oh%2C+I+got%2C+I+got%2C+I+gotta+find+a+way+to+let+go+;Oh%2C+God%2C+I+gotta+get+out+of+the+echo;You're+stuck+on+my+tongue+like+cinnamon.)](https://git.io/typing-svg)
 
