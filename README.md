@@ -7,7 +7,7 @@
 
 [![1002192601.png](https://i.postimg.cc/zXqRSRYb/1002192601.png)](https://postimg.cc/DmYZ70Zn)
 
- [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=11&pause=1000&color=362E37&center=true&vCenter=true&width=450&lines=Oh%2C+I+got%2C+I+got%2C+I+gotta+find+a+way+to+let+go+;Oh%2C+God%2C+I+gotta+get+out+of+the+echo;You're+stuck+on+my+tongue+like+cinnamon.)](https://git.io/typing-svg)
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=11&letterSpacing=fast&pause=800&color=FFDB0E&center=true&vCenter=true&width=435&lines=Call+me+in+the+morning+to+apologise+++;Every+little+lie+gives+me+butterflies;Something+in+the+way+you're+looking+through+my+eyes;Don't+know+if+I'm+gonna+make+it+out+alive" alt="Typing SVG" /></a>
 
 <a href=https://ecrin.straw.page/>straw page</a>
 &nbsp;
